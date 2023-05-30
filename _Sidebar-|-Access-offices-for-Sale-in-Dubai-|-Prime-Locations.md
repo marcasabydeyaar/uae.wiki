@@ -14,5 +14,10 @@ https://flats-for-sale-dubai.mypixieset.com/
 https://properties-for-sale-dubai.pixieset.com/
 https://properties-for-sale-dubai.godaddysites.com/
 https://properties-for-sale-dubai.weebly.com/
+https://properties-for-sale.godaddysites.com/
+https://propertiesforsale.mypixieset.com/
+https://properties-for-sale-uae.weebly.com/
+https://forum.studio-397.com/index.php?members/roberto-edward.60335/
+https://thetinynotes.com/user/robertoedward7
 https://zeldauniverse.net/forums/wsc/index.php?user/5454981-alondrade/#about
 https://nohomers.net/forums/index.php?members/alondrade2.87077/#about
